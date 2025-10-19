@@ -1,7 +1,7 @@
 import asyncio
 from bleak import BleakScanner, BleakClient
 
-HR_UUID = "00002a37-0000-1000-8000-00805f9b34fb"
+HR_UUID = "00002a37-1234-1234-1234-00njjnnjknj"
 
 def handle_heart_rate(_, data: bytearray):
     flags = data[0]
@@ -25,7 +25,7 @@ async def main():
 
     # если по имени не нашли, подставьте известный MAC‑адрес
     if target is None:
-        mac = "EA:AD:62:AA:AC:3D"
+        mac = "EA:AA:00:AA:00:AA"
         if mac.upper() in devices:
             target = devices[mac.upper()][0]
 
